@@ -40,7 +40,8 @@ marwin-pipeline/
 │   └── output.db             # SQLite database
 ├── logs_proof/               # task logs of the successful Airflow runs
 ├── scripts/                  # export_airflow_logs.py, build_report.py
-└── report/                   # Final_Project_Report.pdf + Airflow screenshots
+├── report/                   # Final_Project_Report.pdf + Airflow screenshots
+└── slides/                   # Marwin_Pipeline_Slides.pdf (8 slides for the defense)
 ```
 
 ## Setup
@@ -126,6 +127,19 @@ source airflow_env.sh && airflow dags list-runs marwin_products_pipeline
 | Data passing | through files; XCom carries only row counts |
 
 The DAG runs on its `@daily` schedule. The extra runs on 2026-12-01 in `logs_proof/` (one scheduled run, three manual runs) were manual test triggers with `airflow dags trigger`; they do not change the schedule.
+
+## Presentation
+
+8 slides for the defense: `slides/Marwin_Pipeline_Slides.pdf`. The slides have speaker notes in the online version.
+
+1. Title
+2. Why marwin.kz needs a real browser
+3. Pipeline overview
+4. Scraping problems and solutions
+5. Cleaning
+6. SQLite storage
+7. Airflow DAG
+8. Results
 
 ## Report
 
