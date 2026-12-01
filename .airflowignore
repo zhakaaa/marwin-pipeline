@@ -1,0 +1,9 @@
+.venv
+venv
+airflow_home
+src
+data
+sql
+logs_proof
+report
+scripts

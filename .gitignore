@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Airflow runtime files (metadata DB, config with secrets, passwords, raw logs)
+airflow_home/

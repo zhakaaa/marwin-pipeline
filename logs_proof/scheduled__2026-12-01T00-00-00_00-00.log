@@ -1,0 +1,157 @@
+DAG marwin_products_pipeline | run scheduled__2026-12-01T00:00:00+00:00
+================================================================================
+
+----- task: scrape | attempt=1.log -----
+2026-12-01T18:59:15 INFO    airflow.dag_processing.bundles.manager.DagBundlesManager: DAG bundles loaded: dags-folder
+2026-12-01T18:59:15 INFO    airflow.models.dagbag.DagBag: Filling up the DagBag from <project>/airflow_dag.py
+2026-12-01T18:59:15 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === STEP 1/3 SCRAPE: run scheduled__2026-12-01T00:00:00+00:00 ===
+2026-12-01T18:59:16 INFO    src.scraper: Opening category https://www.marwin.kz/knigi-32627
+2026-12-01T18:59:20 INFO    src.scraper:   [knigi-32627] scroll 1: 24 products collected
+2026-12-01T18:59:21 INFO    src.scraper:   [knigi-32627] scroll 2: 33 products collected
+2026-12-01T18:59:23 INFO    src.scraper:   [knigi-32627] scroll 3: 45 products collected
+2026-12-01T18:59:24 INFO    src.scraper:   [knigi-32627] scroll 4: 54 products collected
+2026-12-01T18:59:26 INFO    src.scraper:   [knigi-32627] scroll 5: 66 products collected
+2026-12-01T18:59:27 INFO    src.scraper:   [knigi-32627] scroll 6: 78 products collected
+2026-12-01T18:59:29 INFO    src.scraper:   [knigi-32627] scroll 7: 87 products collected
+2026-12-01T18:59:31 INFO    src.scraper:   [knigi-32627] scroll 8: 99 products collected
+2026-12-01T18:59:32 INFO    src.scraper:   [knigi-32627] scroll 9: 108 products collected
+2026-12-01T18:59:34 INFO    src.scraper:   [knigi-32627] scroll 10: 120 products collected
+2026-12-01T18:59:35 INFO    src.scraper:   [knigi-32627] scroll 11: 132 products collected
+2026-12-01T18:59:37 INFO    src.scraper:   [knigi-32627] scroll 12: 141 products collected
+2026-12-01T18:59:38 INFO    src.scraper:   [knigi-32627] scroll 13: 153 products collected
+2026-12-01T18:59:40 INFO    src.scraper: Category 'Книги' done: 153 products
+2026-12-01T18:59:40 INFO    src.scraper: Opening category https://www.marwin.kz/igrushki-i-igry-32632
+2026-12-01T18:59:42 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 1: 24 products collected
+2026-12-01T18:59:44 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 2: 33 products collected
+2026-12-01T18:59:45 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 3: 45 products collected
+2026-12-01T18:59:47 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 4: 54 products collected
+2026-12-01T18:59:48 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 5: 66 products collected
+2026-12-01T18:59:50 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 6: 78 products collected
+2026-12-01T18:59:51 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 7: 87 products collected
+2026-12-01T18:59:53 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 8: 99 products collected
+2026-12-01T18:59:54 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 9: 111 products collected
+2026-12-01T18:59:56 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 10: 120 products collected
+2026-12-01T18:59:57 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 11: 132 products collected
+2026-12-01T18:59:59 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 12: 144 products collected
+2026-12-01T19:00:00 INFO    src.scraper:   [igrushki-i-igry-32632] scroll 13: 153 products collected
+2026-12-01T19:00:02 INFO    src.scraper: Category 'Игрушки и игры' done: 153 products
+2026-12-01T19:00:02 INFO    src.scraper: Opening category https://www.marwin.kz/videoigry-i-konsoli-32532
+2026-12-01T19:00:04 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 1: 24 products collected
+2026-12-01T19:00:06 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 2: 33 products collected
+2026-12-01T19:00:07 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 3: 45 products collected
+2026-12-01T19:00:09 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 4: 57 products collected
+2026-12-01T19:00:10 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 5: 66 products collected
+2026-12-01T19:00:12 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 6: 78 products collected
+2026-12-01T19:00:13 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 7: 90 products collected
+2026-12-01T19:00:15 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 8: 102 products collected
+2026-12-01T19:00:16 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 9: 111 products collected
+2026-12-01T19:00:18 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 10: 123 products collected
+2026-12-01T19:00:20 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 11: 132 products collected
+2026-12-01T19:00:21 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 12: 144 products collected
+2026-12-01T19:00:23 INFO    src.scraper:   [videoigry-i-konsoli-32532] scroll 13: 156 products collected
+2026-12-01T19:00:24 INFO    src.scraper: Category 'Видеоигры и консоли' done: 156 products
+2026-12-01T19:00:24 INFO    src.scraper: Opening category https://www.marwin.kz/tovary-dlya-novogo-goda-32727
+2026-12-01T19:00:31 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 1: 24 products collected
+2026-12-01T19:00:32 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 2: 24 products collected
+2026-12-01T19:00:34 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 3: 24 products collected
+2026-12-01T19:00:36 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 4: 24 products collected
+2026-12-01T19:00:38 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 5: 24 products collected
+2026-12-01T19:00:40 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 6: 45 products collected
+2026-12-01T19:00:42 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 7: 57 products collected
+2026-12-01T19:00:44 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 8: 66 products collected
+2026-12-01T19:00:45 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 9: 78 products collected
+2026-12-01T19:00:47 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 10: 90 products collected
+2026-12-01T19:00:48 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 11: 99 products collected
+2026-12-01T19:00:50 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 12: 111 products collected
+2026-12-01T19:00:51 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 13: 120 products collected
+2026-12-01T19:00:53 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 14: 132 products collected
+2026-12-01T19:00:54 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 15: 144 products collected
+2026-12-01T19:00:56 INFO    src.scraper:   [tovary-dlya-novogo-goda-32727] scroll 16: 153 products collected
+2026-12-01T19:00:57 INFO    src.scraper: Category 'Товары для Нового Года' done: 153 products
+2026-12-01T19:00:57 INFO    src.scraper: Opening category https://www.marwin.kz/naushniki-i-audiotehnika-32610
+2026-12-01T19:01:00 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 1: 24 products collected
+2026-12-01T19:01:01 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 2: 33 products collected
+2026-12-01T19:01:03 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 3: 45 products collected
+2026-12-01T19:01:04 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 4: 54 products collected
+2026-12-01T19:01:06 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 5: 66 products collected
+2026-12-01T19:01:07 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 6: 78 products collected
+2026-12-01T19:01:09 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 7: 87 products collected
+2026-12-01T19:01:10 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 8: 99 products collected
+2026-12-01T19:01:12 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 9: 111 products collected
+2026-12-01T19:01:13 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 10: 123 products collected
+2026-12-01T19:01:15 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 11: 135 products collected
+2026-12-01T19:01:16 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 12: 147 products collected
+2026-12-01T19:01:18 INFO    src.scraper:   [naushniki-i-audiotehnika-32610] scroll 13: 156 products collected
+2026-12-01T19:01:19 INFO    src.scraper: Category 'Наушники и аудиотехника' done: 156 products
+2026-12-01T19:01:19 INFO    src.scraper: SCRAPE DONE: 750 raw rows saved to <project>/data/raw_products.csv
+2026-12-01T19:01:19 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === STEP 1/3 SCRAPE finished: 750 raw rows -> <project>/data/raw_products.csv ===
+2026-12-01T19:01:19 INFO    airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator: Done. Returned value was: 750
+2026-12-01T19:01:19 INFO    task: Pushing xcom
+
+----- task: clean | attempt=1.log -----
+2026-12-01T19:01:20 INFO    airflow.dag_processing.bundles.manager.DagBundlesManager: DAG bundles loaded: dags-folder
+2026-12-01T19:01:20 INFO    airflow.models.dagbag.DagBag: Filling up the DagBag from <project>/airflow_dag.py
+2026-12-01T19:01:21 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === STEP 2/3 CLEAN: input 750 raw rows from <project>/data/raw_products.csv ===
+2026-12-01T19:01:21 INFO    src.cleaner: Loaded raw data: 750 rows, 10 columns
+2026-12-01T19:01:21 INFO    src.cleaner: Missing values in raw data:
+category            0
+title               0
+url                 0
+price_text          0
+old_price_text    535
+cashback_text     128
+prime_text        262
+badges_text       518
+image_url           1
+scraped_at          0
+2026-12-01T19:01:21 INFO    src.cleaner: [1] text normalized (NFC, nbsp, whitespace): 750 rows
+2026-12-01T19:01:21 INFO    src.cleaner: [2] types converted (prices -> int KZT, discount -> int %, dates -> datetime)
+2026-12-01T19:01:21 INFO    src.cleaner: [3] dropped 0 rows without id/title/price -> 750 rows
+2026-12-01T19:01:21 INFO    src.cleaner: [3] discount computed for 0 rows, missing discount -> 0
+2026-12-01T19:01:21 INFO    src.cleaner: [4] validation: removed 0 non-positive prices, nulled 0 bad old prices, 0 bad cashback prices
+2026-12-01T19:01:21 INFO    src.cleaner: [5] removed 48 duplicate products (same item in several categories) -> 702 rows
+2026-12-01T19:01:21 INFO    src.cleaner: Missing values after cleaning:
+product_id              0
+title                   0
+brand                 282
+category                0
+price_kzt               0
+old_price_kzt         499
+discount_pct            0
+cashback_price_kzt    120
+cashback_kzt          120
+prime_price_kzt       254
+is_hit                  0
+url                     0
+image_url               1
+scraped_at              0
+2026-12-01T19:01:21 INFO    src.cleaner: Rows per category:
+category
+Книги                      150
+Игрушки и игры             138
+Видеоигры и консоли        138
+Наушники и аудиотехника    138
+Товары для Нового Года     138
+2026-12-01T19:01:21 INFO    src.cleaner: CLEAN DONE: 702 clean rows saved to <project>/data/clean_products.csv
+2026-12-01T19:01:21 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === STEP 2/3 CLEAN finished: 702 clean rows -> <project>/data/clean_products.csv ===
+2026-12-01T19:01:21 INFO    airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator: Done. Returned value was: 702
+2026-12-01T19:01:21 INFO    task: Pushing xcom
+
+----- task: load | attempt=1.log -----
+2026-12-01T19:01:22 INFO    airflow.dag_processing.bundles.manager.DagBundlesManager: DAG bundles loaded: dags-folder
+2026-12-01T19:01:22 INFO    airflow.models.dagbag.DagBag: Filling up the DagBag from <project>/airflow_dag.py
+2026-12-01T19:01:23 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === STEP 3/3 LOAD: input 702 clean rows from <project>/data/clean_products.csv ===
+2026-12-01T19:01:23 INFO    src.loader: Loaded clean data: 702 rows
+2026-12-01T19:01:23 INFO    src.loader: Table `products` is ready (schema: <project>/sql/create_table.sql)
+2026-12-01T19:01:23 INFO    src.loader: Upserted 702 rows: table had 702 rows, now 738 (36 new)
+2026-12-01T19:01:23 INFO    src.loader: Rows per category in DB (category, count, avg price KZT, discounted):
+2026-12-01T19:01:23 INFO    src.loader:    ('Товары для Нового Года', 174, 3479.0, 12)
+2026-12-01T19:01:23 INFO    src.loader:    ('Книги', 150, 9287.0, 17)
+2026-12-01T19:01:23 INFO    src.loader:    ('Видеоигры и консоли', 138, 37930.0, 80)
+2026-12-01T19:01:23 INFO    src.loader:    ('Игрушки и игры', 138, 28686.0, 86)
+2026-12-01T19:01:23 INFO    src.loader:    ('Наушники и аудиотехника', 138, 30193.0, 8)
+2026-12-01T19:01:23 INFO    src.loader: LOAD DONE: SELECT COUNT(*) FROM products = 738 (<project>/data/output.db)
+2026-12-01T19:01:23 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === STEP 3/3 LOAD finished: table products has 738 rows in <project>/data/output.db ===
+2026-12-01T19:01:23 INFO    unusual_prefix_a099b54bf5ff0d91804ef2e355395e06badc8bfe_airflow_dag: === PIPELINE OK: scrape -> clean -> load completed ===
+2026-12-01T19:01:23 INFO    airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator: Done. Returned value was: 738
+2026-12-01T19:01:23 INFO    task: Pushing xcom
